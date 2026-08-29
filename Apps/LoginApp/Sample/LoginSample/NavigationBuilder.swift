@@ -8,7 +8,7 @@
 import SwiftUI
 import SuperKit
 import NavigationKit
-import Factory
+import FactoryKit
 import SuperUI
 import LoginApp
 

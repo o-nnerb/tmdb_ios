@@ -5,7 +5,7 @@
 //  Created by Brenno on 12/03/23.
 //
 
-import Factory
+import FactoryKit
 import SwiftUI
 import NavigationKit
 

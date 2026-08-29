@@ -8,7 +8,7 @@
 import Foundation
 import SuperKit
 import MoviesData
-import Factory
+import FactoryKit
 import RequestDL
 import Logging
 

@@ -7,7 +7,7 @@
 
 import Foundation
 import MoviesData
-import Factory
+import FactoryKit
 
 public struct MoviesLocalDataSource {
 

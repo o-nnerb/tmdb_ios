@@ -19,15 +19,15 @@ let package = Package(
         ),
         .package(
             url: "https://github.com/pointfreeco/swift-composable-architecture.git",
-            from: "1.23.1"
+            from: "1.26.2"
         ),
         .package(
             url: "https://github.com/hmlongco/Factory.git",
-            from: "2.5.3"
+            from: "3.3.2"
         ),
         .package(
             url: "https://github.com/request-dl/request-dl-nio.git",
-            from: "3.1.1"
+            from: "4.1.2"
         ),
         .package(path: "../../Modules/SuperKit"),
         .package(path: "../../Modules/SuperUI")
@@ -37,14 +37,14 @@ let package = Package(
         .target(
             name: "MoviesDomain",
             dependencies: [
-                "Factory",
+                .product(name: "FactoryKit", package: "Factory"),
                 "SuperKit"
             ]
         ),
         .target(
             name: "MoviesData",
             dependencies: [
-                "Factory",
+                .product(name: "FactoryKit", package: "Factory"),
                 "SuperKit",
                 "MoviesDomain"
             ]
@@ -52,7 +52,7 @@ let package = Package(
         .target(
             name: "MoviesStorage",
             dependencies: [
-                "Factory",
+                .product(name: "FactoryKit", package: "Factory"),
                 "SuperKit",
                 "MoviesDomain",
                 "MoviesData"
@@ -61,7 +61,7 @@ let package = Package(
         .target(
             name: "MoviesNetworking",
             dependencies: [
-                "Factory",
+                .product(name: "FactoryKit", package: "Factory"),
                 "SuperKit",
                 "MoviesDomain",
                 "MoviesData",
@@ -73,7 +73,7 @@ let package = Package(
             dependencies: [
                 .product(name: "NavigationKit", package: "navigation-kit"),
                 .product(name: "ComposableArchitecture", package: "swift-composable-architecture"),
-                "Factory",
+                .product(name: "FactoryKit", package: "Factory"),
                 "SuperKit",
                 "SuperUI",
                 "MoviesDomain"
@@ -85,7 +85,7 @@ let package = Package(
             dependencies: [
                 .product(name: "NavigationKit", package: "navigation-kit"),
                 .product(name: "ComposableArchitecture", package: "swift-composable-architecture"),
-                "Factory",
+                .product(name: "FactoryKit", package: "Factory"),
                 "SuperKit",
                 "SuperUI",
                 "MoviesDomain",
@@ -99,7 +99,7 @@ let package = Package(
             dependencies: [
                 .product(name: "NavigationKit", package: "navigation-kit"),
                 .product(name: "ComposableArchitecture", package: "swift-composable-architecture"),
-                "Factory",
+                .product(name: "FactoryKit", package: "Factory"),
                 "SuperKit",
                 "SuperUI",
 

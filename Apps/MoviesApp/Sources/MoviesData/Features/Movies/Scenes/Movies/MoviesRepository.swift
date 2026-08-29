@@ -7,7 +7,7 @@
 
 import Foundation
 import MoviesDomain
-import Factory
+import FactoryKit
 
 public struct MoviesRepository {
 

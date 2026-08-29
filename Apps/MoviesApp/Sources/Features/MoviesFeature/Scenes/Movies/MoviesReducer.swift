@@ -8,7 +8,7 @@
 import SwiftUI
 import NavigationKit
 import ComposableArchitecture
-import Factory
+import FactoryKit
 import SuperKit
 import MoviesDomain
 import MoviesScenes

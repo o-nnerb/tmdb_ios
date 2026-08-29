@@ -6,7 +6,7 @@
 //
 
 import SuperKit
-import Factory
+import FactoryKit
 import LoginDomain
 
 struct DomainAssembly: Assembly {

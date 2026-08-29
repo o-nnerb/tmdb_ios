@@ -7,7 +7,7 @@
 
 import SwiftUI
 import SuperKit
-import Factory
+import FactoryKit
 import LoginApp
 import MoviesApp
 
